@@ -156,6 +156,6 @@ The control is now ready to use as you would any other control. In the final ste
         
         End Sub
             
-Press F5 to run the program. Enter your first and last name, leaving the middle name blank, and then press the Tab key. The message box should display.
+1. Press F5 to run the program. Enter your first and last name, leaving the middle name blank, and then press the Tab key. The message box should display.
 
  Note   If your Interop UserControl exposes custom events, there is an additional step that you must take to enable the events. For more information, see How To: Handle Interop UserControl Events.
