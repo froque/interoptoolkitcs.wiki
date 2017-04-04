@@ -32,12 +32,12 @@ Interop UserControls are .NET controls, and as such there are a few limitations 
 
 The following topics provide more information about creating and using Interop UserControls.
 
-How To: Create an Interop UserControl
+[[How To: Create an Interop UserControl]]
 
-How To: Handle Interop UserControl Events
+[[How To: Handle Interop UserControl Events]]
 
-How To: Debug a Hybrid Application
+[[How To: Debug a Hybrid Application]]
 
-How To: Deploy A Hybrid Application
+[[How To: Deploy A Hybrid Application]]
 
-Walkthrough Creating and Consuming an Interop User Control
+[[Walkthrough Creating and Consuming an Interop User Control]]
