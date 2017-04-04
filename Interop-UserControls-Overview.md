@@ -14,7 +14,7 @@ In order to avoid breaking changes and ensure binary compatibility between diffe
 d)word.
 1. You must make sure that any data types can be marshalled correctly.
 
-Custom events can also be added and raised using the **event** keyword. For more information, see How To: Handle Interop UserControl Events.
+Custom events can also be added and raised using the **event** keyword. For more information, see [[How To: Handle Interop UserControl Events]].
 
 You can also create a control library containing multiple Interop UserControls, creating additional controls in your Interop UserControl project by using the VB6 Interop UserControl item template.
 
