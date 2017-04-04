@@ -7,14 +7,17 @@ The documentation and sample code provided with this project is intended to supp
 
 # Getting Started
 
-Interop UserControls Overview
-Walkthrough Creating and Consuming an Interop User Control
+[[Interop UserControls Overview|Interop-UserControls-Overview]]
+
+[[Walkthrough Creating and Consuming an Interop User Control]]
 
 # How-Tos
 
 This section contains C#-equivalent versions of the VB How To scenarios.
-How To: Create an Interop UserControl
-How To: Handle Interop UserControl Events
+
+[[How To: Create an Interop UserControl]]
+
+[[How To: Handle Interop UserControl Events]]
 
 # References
 
